@@ -13,5 +13,4 @@ public interface StockRepository extends JpaRepository<Stock, Long> {
     Page<Stock> findByProductIdAndWarehouseId(Long productId, Long warehouseId, Pageable pageable);
     Page<Stock> findByWarehouseId(Long warehouseId, Pageable pageable);
     Page<Stock> findByProductId(Long productId, Pageable pageable);
-    List<Stock> findByProductId(Long productId);
 }

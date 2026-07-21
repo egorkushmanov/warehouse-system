@@ -1,6 +1,6 @@
 package com.warehouse.system.entity;
 
 public enum MovementType {
-    IN,  // приход товара на склад
-    OUT  // списание/расход товара со склада
+    IN,  // goods receipt to warehouse
+    OUT  // write-off/sale from warehouse
 }

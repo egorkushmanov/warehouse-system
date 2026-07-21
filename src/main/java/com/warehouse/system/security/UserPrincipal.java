@@ -31,7 +31,7 @@ public class UserPrincipal implements UserDetails {
 
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
-        // Роль храним с префиксом ROLE_, как того требует Spring Security для hasRole()
+        // Role stored with ROLE_ prefix as required by Spring Security hasRole()
         return List.of(new SimpleGrantedAuthority("ROLE_" + role));
     }
 
